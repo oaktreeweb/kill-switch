@@ -1,0 +1,14 @@
+﻿Font Modification Notice
+
+Noto Sans JP
+Copyright 2014-2021 Adobe (http://www.adobe.com/),
+with Reserved Font Name 'Source'.
+
+Noto Serif JP
+Copyright 2017-2024 Adobe (http://www.adobe.com/).
+
+Both fonts have been subsetted for the KILL SWITCH website.
+The original copyright and license metadata are retained.
+
+Licensed under the SIL Open Font License, Version 1.1.
+See the accompanying OFL license files.
