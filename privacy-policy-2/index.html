@@ -4,7 +4,22 @@
 	
 	<meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="max-image-preview:large">
-<title>PRIVACY POLICY – KILL SWITCH</title>
+	<script>
+	if (
+		location.hostname === 'oaktreeweb.github.io' &&
+		location.pathname.startsWith('/kill-switch/')
+	) {
+		window.dataLayer = window.dataLayer || [];
+		window.gtag = function(){window.dataLayer.push(arguments);};
+		gtag('js', new Date());
+
+		const script = document.createElement('script');
+		script.async = true;
+		script.src = 'https://www.googletagmanager.com/gtm.js?id=G-3YREW96NZH';
+		document.head.appendChild(script);
+	}
+	</script>
+	<title>PRIVACY POLICY – KILL SWITCH</title>
 
 
 
@@ -49,6 +64,18 @@ img:is([sizes=auto i],[sizes^="auto," i]){contain-intrinsic-size:3000px 1500px}
 <style id="wp-block-heading-inline-css">
 h1:where(.wp-block-heading).has-background,h2:where(.wp-block-heading).has-background,h3:where(.wp-block-heading).has-background,h4:where(.wp-block-heading).has-background,h5:where(.wp-block-heading).has-background,h6:where(.wp-block-heading).has-background{padding:1.25em 2.375em}h1.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h1.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]),h2.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h2.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]),h3.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h3.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]),h4.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h4.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]),h5.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h5.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]),h6.has-text-align-left[style*=writing-mode]:where([style*=vertical-lr]),h6.has-text-align-right[style*=writing-mode]:where([style*=vertical-rl]){rotate:180deg}
 /*# sourceURL=https://oaktreeweb.github.io/kill-switch/wp-includes/blocks/heading/style.min.css */
+</style>
+<style id="wp-block-list-inline-css">
+ol,ul{box-sizing:border-box}:root :where(.wp-block-list.has-background){padding:1.25em 2.375em}
+
+				ul.is-style-checkmark-list {
+					list-style-type: "\2713";
+				}
+
+				ul.is-style-checkmark-list li {
+					padding-inline-start: 1ch;
+				}
+/*# sourceURL=wp-block-list-inline-css */
 </style>
 <style id="wp-block-post-content-inline-css">
 .wp-block-post-content{display:flow-root}
@@ -739,7 +766,19 @@ body.single-post .ks-single-status-wrap {
 }
 
 /* ===============================
-   10. SP
+   10. PRIVACY POLICY
+   外部サービスへのリンク
+   =============================== */
+
+.ks-policy-links a {
+  font-family: var(--wp--preset--font-family--noto-sans-jp);
+  font-size: var(--wp--preset--font-size--medium);
+  font-weight: 400;
+  line-height: 1.8;
+}
+
+/* ===============================
+   11. SP
    画面幅767px以下の調整
    =============================== */
 @media (max-width: 767px) {
@@ -1022,6 +1061,7 @@ p.ks-stop-message {
 :root :where(.wp-block-navigation){font-size: var(--wp--preset--font-size--medium);}
 :root :where(.wp-block-navigation a:where(:not(.wp-element-button))){text-decoration: none;}
 :root :where(.wp-block-navigation a:where(:not(.wp-element-button)):hover){text-decoration: underline;}
+:root :where(.wp-block-list li){margin-top: 0.5rem;}
 /*# sourceURL=global-styles-inline-css */
 </style>
 <style id="core-block-supports-inline-css">
@@ -1187,7 +1227,7 @@ a{text-decoration-thickness:1px!important;text-underline-offset:.1em}:where(.wp-
 
 
 
-<p class="wp-block-paragraph">本サイトでは、サイトの機能維持や外部サービスの利用に伴い、Cookie等の技術が使用される場合があります。</p>
+<p class="wp-block-paragraph">本サイトでは、サイトの機能維持、アクセス解析および外部サービスの利用に伴い、Cookie等の技術を使用しています。</p>
 
 
 
@@ -1201,11 +1241,33 @@ a{text-decoration-thickness:1px!important;text-underline-offset:.1em}:where(.wp-
 
 
 
-<p class="wp-block-paragraph">本サイトでは、YouTube等の外部サービスを利用する場合があります。</p>
+<p class="wp-block-paragraph">本サイトでは、利用状況の把握および品質の向上を目的として、Google LLCが提供するアクセス解析サービス「Google アナリティクス（GA4）」を利用しています。</p>
 
 
 
-<p class="wp-block-paragraph">外部サービスにおける情報の取得および取り扱いについては、各サービス提供者が定めるプライバシーポリシーをご確認ください。</p>
+<p class="wp-block-paragraph">Google アナリティクスでは、Cookie等を使用して、閲覧ページ、利用環境、サイト内での操作等の情報を収集し、Googleに送信します。</p>
+
+
+
+<p class="wp-block-paragraph">また、本サイトでは、YouTube等の外部サービスを利用する場合があります。</p>
+
+
+
+<p class="wp-block-paragraph">外部サービスにおける情報の取得および取り扱いについては、各サービス提供者が定めるプライバシーポリシー等をご確認ください。</p>
+
+
+
+<ul class="wp-block-list ks-policy-links has-noto-serif-jp-font-family has-small-font-size">
+<li><a href="https://policies.google.com/privacy?hl=ja" target="_blank" rel="noopener">Google プライバシーポリシー</a></li>
+
+
+
+<li><a href="https://policies.google.com/technologies/partner-sites?hl=ja" target="_blank" rel="noopener">Googleのサービスを使用するサイトやアプリから収集した情報のGoogleによる使用</a></li>
+
+
+
+<li><a href="https://tools.google.com/dlpage/gaoptout?hl=ja" target="_blank" rel="noopener">Google アナリティクス オプトアウト アドオン</a></li>
+</ul>
 </div>
 
 
